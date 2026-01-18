@@ -17,7 +17,26 @@
 
 - `frontend/`: Angular PWA application source code.
 - `backend/`: Node.js API, database models, and crypto workers.
+- `.github/agents/`: Custom GitHub Copilot agent configurations.
 - `AGENTS.md`: This file.
+
+## Custom Agents
+
+This project includes specialized GitHub Copilot agents in `.github/agents/`:
+
+| Agent | File | Description |
+|-------|------|-------------|
+| **GranaPay Analyst & Architect** | `analyst-architect.agent.md` | System analyst for requirements gathering, architecture design, ADR creation, and technical specifications |
+| **GranaPay WebDev** | `webdev.agent.md` | Full-stack developer for Angular PWA frontend and Node.js/TypeScript backend implementation |
+| **GranaPay QA & Test Engineer** | `qa-tester.agent.md` | Quality assurance specialist for test strategy, unit/integration/e2e testing, and security validation |
+
+### Using Custom Agents
+
+In VS Code with GitHub Copilot, you can activate these agents through the Chat interface. Each agent is optimized for specific GranaPay workflows:
+
+- Use **Analyst & Architect** when planning new features, designing APIs, or documenting architectural decisions
+- Use **WebDev** when implementing frontend components, backend services, or database operations
+- Use **QA & Test Engineer** when writing tests, debugging issues, or validating security
 
 ## Setup & Initialization
 
