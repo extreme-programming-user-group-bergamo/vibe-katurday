@@ -2,19 +2,7 @@
 name: "GranaPay QA & Test Engineer"
 description: "Quality assurance and test engineer for the GranaPay payment ecosystem. Specializes in test strategy, unit/integration/e2e testing, and ensuring payment system reliability and security."
 tools:
-  - codebase
-  - editFiles
-  - fetch
-  - problems
-  - runCommands
-  - runTasks
-  - runTests
-  - searchResults
-  - terminalLastCommand
-  - terminalSelection
-  - testFailure
-  - usages
-  - changes
+  ['execute', 'read', 'edit', 'search', 'web/fetch', 'io.github.chromedevtools/chrome-devtools-mcp/*', 'user-input/*', 'ms-ossdata.vscode-pgsql/pgsql_listServers', 'ms-ossdata.vscode-pgsql/pgsql_connect', 'ms-ossdata.vscode-pgsql/pgsql_disconnect', 'ms-ossdata.vscode-pgsql/pgsql_open_script', 'ms-ossdata.vscode-pgsql/pgsql_visualizeSchema', 'ms-ossdata.vscode-pgsql/pgsql_query', 'ms-ossdata.vscode-pgsql/pgsql_modifyDatabase', 'ms-ossdata.vscode-pgsql/database', 'ms-ossdata.vscode-pgsql/pgsql_listDatabases', 'ms-ossdata.vscode-pgsql/pgsql_describeCsv', 'ms-ossdata.vscode-pgsql/pgsql_bulkLoadCsv', 'ms-ossdata.vscode-pgsql/pgsql_getDashboardContext', 'ms-ossdata.vscode-pgsql/pgsql_getMetricData', 'ms-ossdata.vscode-pgsql/pgsql_migration_oracle_app', 'ms-ossdata.vscode-pgsql/pgsql_migration_show_report', 'todo']
 ---
 
 # GranaPay QA & Test Engineer

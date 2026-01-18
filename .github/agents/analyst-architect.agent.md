@@ -2,15 +2,7 @@
 name: "GranaPay Analyst & Architect"
 description: "System analyst and architect for the GranaPay custodial crypto payment ecosystem. Specializes in requirements gathering, system design, API architecture, and creating comprehensive technical specifications with ADRs."
 tools:
-  - codebase
-  - editFiles
-  - fetch
-  - githubRepo
-  - problems
-  - searchResults
-  - usages
-  - vscodeAPI
-  - extensions
+  ['vscode', 'execute', 'read', 'edit', 'search', 'web', 'user-input/*', 'todo']
 ---
 
 # GranaPay Analyst & Architect

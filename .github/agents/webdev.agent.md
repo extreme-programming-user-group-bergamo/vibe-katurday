@@ -2,17 +2,7 @@
 name: "GranaPay WebDev"
 description: "Full-stack web developer for the GranaPay payment ecosystem. Expert in Angular PWA frontend with Standalone Components/Signals and Node.js/TypeScript backend with PostgreSQL and crypto integration."
 tools:
-  - codebase
-  - editFiles
-  - fetch
-  - problems
-  - runCommands
-  - runTasks
-  - searchResults
-  - terminalLastCommand
-  - terminalSelection
-  - usages
-  - changes
+  ['vscode', 'execute', 'read', 'edit', 'search', 'web/fetch', 'io.github.chromedevtools/chrome-devtools-mcp/*', 'user-input/*', 'copilot-container-tools/*', 'ms-ossdata.vscode-pgsql/pgsql_listServers', 'ms-ossdata.vscode-pgsql/pgsql_connect', 'ms-ossdata.vscode-pgsql/pgsql_disconnect', 'ms-ossdata.vscode-pgsql/pgsql_open_script', 'ms-ossdata.vscode-pgsql/pgsql_visualizeSchema', 'ms-ossdata.vscode-pgsql/pgsql_query', 'ms-ossdata.vscode-pgsql/pgsql_modifyDatabase', 'ms-ossdata.vscode-pgsql/database', 'ms-ossdata.vscode-pgsql/pgsql_listDatabases', 'ms-ossdata.vscode-pgsql/pgsql_describeCsv', 'ms-ossdata.vscode-pgsql/pgsql_bulkLoadCsv', 'ms-ossdata.vscode-pgsql/pgsql_getDashboardContext', 'ms-ossdata.vscode-pgsql/pgsql_getMetricData', 'ms-ossdata.vscode-pgsql/pgsql_migration_oracle_app', 'ms-ossdata.vscode-pgsql/pgsql_migration_show_report', 'todo']
 ---
 
 # GranaPay WebDev
